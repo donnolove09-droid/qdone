@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: asn-sms-bot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 bot.py
+    healthCheckPath: /health
+    # Key luu trong SQLite. Free tier xoa o dia moi lan restart ->
+    # muon giu key thi nang goi co Disk roi bo comment 4 dong duoi
+    # va them bien DATA_DIR=/var/data
+    # disk:
+    #   name: asn-data
+    #   mountPath: /var/data
+    #   sizeGB: 1
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: KEY_HOURS
+        value: "24"
+      - key: ADMIN_IDS
+        sync: false
+      - key: DEFAULT_ROUNDS
+        value: "1"
+      - key: DEFAULT_DELAY
+        value: "1.0"
+      - key: DEFAULT_HITS
+        value: "2"
+      - key: MAX_WORKERS
+        value: "80"
+      - key: API_TIMEOUT
+        value: "20"
+      - key: WEBHOOK_KEY
+        sync: false

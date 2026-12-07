@@ -1,0 +1,42 @@
+{
+  "_huong_dan": "Copy file nay thanh keys.json roi dien key. Gateway nao de trong -> bi bo qua, khong gay loi. Nho them keys.json vao .gitignore.",
+
+  "_TRUNG_QUOC": "--- Trung Quoc ---",
+  "aliyun":  {"key_id": "", "secret": "", "sign": "ASN", "template": "SMS_000000", "param": "{\"code\":\"123456\"}"},
+  "tencent": {"secret_id": "", "secret_key": "", "sdk_app_id": "", "sign": "ASN", "template": "000000", "region": "ap-guangzhou", "param": "123456"},
+  "yunpian": {"apikey": "", "text": "【ASN】Ma xac thuc cua ban la 123456"},
+  "submail": {"appid": "", "appkey": "", "project": "", "text": "【ASN】Ma xac thuc 123456"},
+  "sms253":  {"account": "", "password": "", "text": "Ma xac thuc cua ban la 123456"},
+  "huawei":  {"app_key": "", "app_secret": "", "sender": "ASN", "template_id": "", "endpoint": "https://smsapi.cn-north-4.myhuaweicloud.com:443", "param": "123456"},
+
+  "_NGÃ": "--- Nga ---",
+  "smsru":     {"api_id": "", "from": "ASN"},
+  "smsc":      {"login": "", "password": "", "sender": "ASN"},
+  "littlesms": {"user": "", "apikey": "", "sender": "ASN"},
+  "devino":    {"login": "", "password": "", "sender": "ASN"},
+
+  "_THAI_LAN": "--- Thai Lan ---",
+  "thaibulksms": {"api_key": "", "api_secret": "", "sender": "ASN"},
+  "smsmkt":      {"token": "", "sender": "SMSMKT"},
+
+  "_BRAZIL": "--- Brazil ---",
+  "zenvia":  {"token": "", "from": "ASN"},
+  "comtele": {"api_key": "", "sender": "ASN"},
+
+  "_VIET_NAM": "--- Viet Nam ---",
+  "speedsms": {"token": "", "sender": ""},
+  "esms":     {"api_key": "", "secret_key": "", "brandname": "ASN", "sms_type": "2"},
+  "vietguys": {"username": "", "password": "", "brandname": "ASN"},
+  "stringee": {"sid": "", "secret": "", "from_number": "ASN"},
+
+  "_TOAN_CAU": "--- Gateway toan cau (gui duoc moi nuoc) ---",
+  "twilio":      {"sid": "", "token": "", "from": "+12025550100"},
+  "vonage":      {"key": "", "secret": "", "from": "ASN"},
+  "plivo":       {"auth_id": "", "auth_token": "", "from": "+12025550100"},
+  "sinch":       {"service_plan_id": "", "token": "", "from": "+12025550100"},
+  "telnyx":      {"api_key": "", "from": "+12025550100"},
+  "messagebird": {"access_key": "", "from": "ASN"},
+  "infobip":     {"base_url": "https://xxxxx.api.infobip.com", "api_key": "", "from": "ASN"},
+  "clicksend":   {"username": "", "api_key": "", "from": "ASN"},
+  "bulksms":     {"token_id": "", "token_secret": "", "from": "ASN"}
+}
